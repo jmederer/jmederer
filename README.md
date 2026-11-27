@@ -46,7 +46,7 @@ Hi, welcome to my GitHub profile! 👋
 #### 👯 Check out some of my recent followers
 
 - [kirkanos](https://github.com/kirkanos)
-- [kritzeljan](https://github.com/kritzeljan)
+- [siegelmeister](https://github.com/siegelmeister)
 - [nce](https://github.com/nce)
 - [nikolausschueler](https://github.com/nikolausschueler)
 - [mcsage](https://github.com/mcsage)
